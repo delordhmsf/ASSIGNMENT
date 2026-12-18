@@ -9,7 +9,11 @@
 </head>
 <body>
     <header>
-        <h2 ><a class="logo" href="index.html">Royal Baptist Church</a></h2>
+         <a class="logo" href="index.html">
+                 <img class="bap" src="baptist.jpg" alt="Baptist Church Logo">
+        <h1> Royal Baptist Church</h1></a>
+        
+
         <button id="menu-btn" aria-label="Toggle menu">☰</button>
         <nav id="nav">
         
@@ -26,13 +30,36 @@
  </section>
 
        <br> 
-        <div class="find"><h3> Find us</h3>
-        <p><a href="https://www.google.com/maps/place/Royal+Baptist+Church/@-0.200000,32.500000,15z/data=!4m2!3m1!1s0x0:0x0?hl=en" target="_blank">Kenyase Tewobaabi , near Eagle Hotel</a></p>
+        <div class="find"><h2> Find us</h2>
+        <p><a class="loc" href="https://www.google.com/maps/place/Royal+Baptist+Church/@-0.200000,32.500000,15z/data=!4m2!3m1!1s0x0:0x0?hl=en" target="_blank">Kenyase Tewobaabi , near Eagle Hotel</a></p>
 
     </div>
 
 
-<form id="reach us"
+<section class="contact form">
+    <h2>Contact form</h2>
+
+    <form id="contact form"novalidate>
+        <div class="field">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name"placeholder="eg.Kofi Mensah" required>
+        </div>
+        <div class="field">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="eg.you@example.com" required>
+        </div>
+        <div class="field">
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" placeholder="eg.+233242345678" required>
+        </div>
+        <div class="field">
+            <label for="message">Message or Prayer Request:</label>
+            <textarea id="message" name="message" rows="5" placeholder="Enter your message or prayer request here..." required></textarea>
+        </div>
+        <button type="submit">Submit</button>
+        <p id="form-feedback"></p>
+    </form>
+</section>
 
     </main>
 

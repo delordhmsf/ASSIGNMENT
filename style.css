@@ -53,14 +53,118 @@ nav a:hover {
     padding: 14px 0;
   }
 }
-.logo {color: white; text-decoration: none; }
-.find {display:grid;background: rgb(210, 210, 217); color: rgb(7, 5, 5); padding: 12px 20px; border-radius: 8px; text-decoration: none; }
+.logo {color: white; text-decoration: none;
+align-items:center;} 
+.bap{text-decoration:none;
+border-radius:50%;max-width: 70px;max-height: 70px; }
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;                
+  color: white;
+  text-decoration: none;
+}
 
-.cn{display:flex; justify-content:space-between; align-items:center; flex-wrap: wrap; background: rgb(36, 36, 77); color: white; padding: 12px 20px;  text-decoration: none; }
+.logo img {
+  height: 60px;
+  width: auto;              
+}
+
+.logo h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+.find {display:grid;background: rgb(210, 210, 217);
+     color: rgb(7, 5, 5); padding: 12px 20px;
+     border-radius: 20px; text-decoration: none; max-width: 300px; margin: 12px auto; text-align: center; }
+.find h2 { color: blue; margin: 0; font-size: 1.7rem; }
+.loc{text-decoration: none; color: rgb(7, 5, 5); font-size: 1.2rem; }
+
+.cn{display:flex;
+     justify-content:space-between;
+      align-items:center; flex-wrap: wrap;
+       background: rgb(36, 36, 77); color: white;
+        padding: 12px 20px;  text-decoration: none; }
+
+
+
+.contact-form {
+  margin: 24px 16px;
+  padding: 20px;
+  background: #f1f1ee;
+  border-radius: 12px;
+}
+
+.field {
+  margin-bottom: 16px;
+}
+
+.field label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #999;
+  border-radius: 8px;
+  font-family: inherit;
+}
+
+.contact-form button {
+  background: #25254f;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.error { color: #b00020; }
+.success { color: #1b7a3d; }
+button[type="submit"] {
+  background: #25254f;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-family: inherit;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+button[type="submit"]:hover {
+  background: #3a3a7a;
+}
+
+button[type="submit"]:active {
+  transform: scale(0.97);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 footer {
   background: #25254f;   
   color: white;
   padding: 20px 30px;
-  text-align: center;
-}
+    text-align: center;}
